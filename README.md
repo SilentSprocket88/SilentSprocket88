@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm SilentSprocket88 ✨
 
-<!--
-**SilentSprocket88/SilentSprocket88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer who is into football
 
-Here are some ideas to get you started:
+**On my radar:** automation, Python and CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `Python & Django` · `Go & PostgreSQL` · `Haskell` · `C & Linux` · `Ruby` · `Swift` · `Go & Docker`
+
+**A few things about me:** Test automation engineer · TypeScript & React.
+
+**Languages:** Learning Korean & Lithuanian
+
+Thanks for stopping by!
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
